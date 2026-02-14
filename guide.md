@@ -97,7 +97,15 @@ Now let's build it.
 
 ## Step 1: Set Up Shop
 
-Create a new directory and install the Anthropic SDK.
+Clone the repository and install dependencies:
+
+```bash
+git clone https://github.com/grizzlypeaksoftware/gps-agentic-loop-tutorial.git
+cd gps-agentic-loop-tutorial
+npm install
+```
+
+Or, if you prefer to start from scratch:
 
 ```bash
 mkdir my-agent
@@ -728,6 +736,7 @@ Happy building.
 
 ## Further Reading
 
+- [Source Code for This Tutorial](https://github.com/grizzlypeaksoftware/gps-agentic-loop-tutorial)
 - [Anthropic Tool Use Documentation](https://docs.anthropic.com/en/docs/build-with-claude/tool-use/overview)
 - [Anthropic Cookbook: Tool Use Examples](https://github.com/anthropics/anthropic-cookbook)
 - [Anthropic SDK for Node.js](https://github.com/anthropics/anthropic-sdk-node)
