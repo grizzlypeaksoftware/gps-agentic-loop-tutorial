@@ -1,0 +1,16 @@
+{
+  "name": "gps-agentic-loop-tutorial",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Shane Larson- Grizzly Peak Software",
+  "license": "ISC",
+  "description": "A demonstration of an agentic loop using the GPS agent framework and the Anthropic API.",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.74.0",
+    "dotenv": "^17.3.1"
+  }
+}
